@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+:root{
+  /* COLORS */
+  --pri-clr: #ff9b51;
+  --sec-clr: #25343f;
+  --gray: #bfc9d1;
+  --light-gray: #eaefef;
+  --white-clr: #f1f1f1;
+  --black-clr: #1c1c1c;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'DM Sans', sans-serif;
+}

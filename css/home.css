@@ -1,0 +1,42 @@
+section.hero{
+  background-color: var(--sec-clr);
+  color: var(--white-clr);
+
+  padding: 8rem 2rem 4rem;
+  /* display: flex; justify-content: center; align-items: center; */
+  /* text-align: center; */
+}
+
+section.hero p{
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+#quick-search{
+  margin-top: 1rem;
+  display: flex; align-items: center; justify-content: center; gap: .4rem;
+  
+}
+#quick-search input, #quick-search button{
+  padding: .4rem;
+  background-color: transparent;
+  color: var(--white-clr);
+  border-radius: .2rem; outline: none;
+  border: 1px solid var(--white-clr);
+}
+
+#quick-search input{
+  min-width: 240px;
+}
+
+#quick-search button{
+  cursor: pointer;
+  background-color: var(--white-clr); border: none;
+  color: var(--sec-clr);
+  font-weight: 600;
+}
+
+::placeholder{
+  color: var(--white-clr); opacity: .5;
+  font-style: italic;
+}
