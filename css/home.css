@@ -40,3 +40,15 @@ section.hero p{
   color: var(--white-clr); opacity: .5;
   font-style: italic;
 }
+
+section >div{
+  margin: 2rem;
+}
+
+section .contact-infor ul{
+  list-style-type: none;
+}
+
+.team .card{
+  
+}
