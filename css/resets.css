@@ -16,3 +16,19 @@
   box-sizing: border-box;
   font-family: 'DM Sans', sans-serif;
 }
+
+button{
+  padding: .4rem 1rem;
+  outline: none; color: white; border: none;
+  background-color: black;
+  border-radius: .2rem;
+  cursor: pointer;
+}
+
+.link-btn{
+  font-weight: bold;
+  font-style: italic;
+  background: none;
+  padding: .4rem 0 .2rem;
+  color: #0f6637;
+}

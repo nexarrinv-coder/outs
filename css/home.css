@@ -1,3 +1,5 @@
+
+
 section.hero{
   background-color: var(--sec-clr);
   color: var(--white-clr);
@@ -36,7 +38,26 @@ section.hero p{
   font-weight: 600;
 }
 
-::placeholder{
+.add2db{
+  display: flex;
+}
+
+.add2db>div{
+  flex-grow: 2;
+  border: 1px solid;
+  margin: 0;
+  padding: 2rem 2rem;
+
+  display: flex; justify-content: center; align-items: flex-start;
+  flex-direction: column;
+}
+
+.add2db>div input{
+  padding: .2rem .4rem;
+  min-width: 200px;
+}
+
+section.hero::placeholder{
   color: var(--white-clr); opacity: .5;
   font-style: italic;
 }
